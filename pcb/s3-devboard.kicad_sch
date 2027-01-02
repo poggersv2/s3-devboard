@@ -11757,7 +11757,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "EasyEDA:SW-SMD_L3.9-W3.0-P4.45"
 			(at 285.75 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -11780,6 +11780,28 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 285.75 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C720477"
+			(at 285.75 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TS-1088-AR02016"
 			(at 285.75 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -12072,7 +12094,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "EasyEDA:SW-SMD_L3.9-W3.0-P4.45"
 			(at 285.75 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -12095,6 +12117,28 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 285.75 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C720477"
+			(at 285.75 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TS-1088-AR02016"
 			(at 285.75 78.74 0)
 			(hide yes)
 			(show_name no)
