@@ -542,7 +542,9 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
+    "net_colors": {
+      "GND": "rgb(101, 255, 4)"
+    },
     "netclass_assignments": {},
     "netclass_patterns": []
   },
