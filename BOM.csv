@@ -1,0 +1,25 @@
+﻿Index,LCSC#,MPN,Manufacturer,Package,Customer #,Description,RoHS,Quantity,MOQ,Multiple,Unit Price($),Extended Price($),Product Link
+1,C11702,0402WGF1001TCE,UNI-ROYAL,0402,,1kΩ ±1% 62.5mW 0402 Thick Film Resistor,yes,100,100,100,0.0009,0.09,https://www.lcsc.com/product-detail/C11702.html
+2,C2986030,19-217/G7C-AN1P2/6T,EVERLIGHT,0603,,575nm 120° Yellow Green 25mA 2V 569.5nm~577.5nm 0603 LED Indication - Discrete RoHS,yes,50,50,50,0.0157,0.79,https://www.lcsc.com/product-detail/C2986030.html
+3,C2922787,SK6812MINI-HS,OPSCO Optoelectronics,"SMD-4P,3.7x3.5mm",,"SMD-4P,3.7x3.5mm LED Addressable, Specialty RoHS",yes,5,5,5,0.1079,0.54,https://www.lcsc.com/product-detail/C2922787.html
+4,C964632,CP2102N-A02-GQFN28R,SILICON LABS,QFN-28-EP(5x5),,USB to UART QFN-28-EP(5x5) Controllers RoHS,yes,5,1,1,1.7953,8.98,https://www.lcsc.com/product-detail/C964632.html
+5,C2913201,ESP32-S3-WROOM-1-N8R8,ESPRESSIF,"SMD,25.5x18mm",,"2.4GHz ESP32-S3R8 On-board PCB Antenna -104.5dBm SMD,25.5x18mm RF Transceiver Modules and Modems RoHS",yes,5,1,1,5.1795,25.9,https://www.lcsc.com/product-detail/C2913201.html
+6,C7519,USBLC6-2SC6,ST,SOT-23-6L,,17VC Clamp 5A Ipp ESD DIODE SOT-23-6L,yes,10,5,5,0.1681,1.68,https://www.lcsc.com/product-detail/C7519.html
+7,C15578,TLV1117LV33DCYR,TI,SOT-223,,"3.3V Positive Fixed SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators RoHS",yes,5,5,5,0.403,2.02,https://www.lcsc.com/product-detail/C15578.html
+8,C720477,TS-1088-AR02016,XUNPU,"SMD,4x3mm",,Tactile Switch SPST 160gf 2mm SMD (SMT) Tab 4mm x 3mm Surface Mount,yes,10,10,10,0.051,0.51,https://www.lcsc.com/product-detail/C720477.html
+9,C25896,0402WGF4752TCE,UNI-ROYAL,0402,,47.5kΩ ±1% 62.5mW 0402 Thick Film Resistor,yes,100,100,100,0.001,0.1,https://www.lcsc.com/product-detail/C25896.html
+10,C43473,0402WGF2212TCE,UNI-ROYAL,0402,,22.1kΩ ±1% 62.5mW 0402 Thick Film Resistor,yes,100,100,100,0.0012,0.12,https://www.lcsc.com/product-detail/C43473.html
+11,C19702,CL10A106KP8NNNC,Samsung Electro-Mechanics,0603,,10uF ±10% 10V Ceramic Capacitor X5R 0603,yes,40,20,20,0.0132,0.53,https://www.lcsc.com/product-detail/C19702.html
+12,C25744,0402WGF1002TCE,UNI-ROYAL,0402,,10kΩ ±1% 62.5mW 0402 Thick Film Resistor,yes,100,100,100,0.0008,0.08,https://www.lcsc.com/product-detail/C25744.html
+13,C25905,0402WGF5101TCE,UNI-ROYAL,0402,,5.1kΩ ±1% 62.5mW 0402 Thick Film Resistor,yes,100,100,100,0.0008,0.08,https://www.lcsc.com/product-detail/C25905.html
+14,C49581,L8050QLT1G,LRC,SOT-23,,Bipolar (BJT) Transistor NPN 25V 800mA 225mW Surface Mount SOT-23,yes,50,50,50,0.0162,0.81,https://www.lcsc.com/product-detail/C49581.html
+15,C20610289,KH-2.54PH180-1X22P-L11.5,kinghelm,"Through Hole,P=2.54mm",,"Through Hole 1 2.54mm Square pin 3A 2.5mm 6mm Gold -40℃~+105℃ 22P 3mm Black 1x22P Through Hole,P=2.54mm Headers, Male Pins ",yes,10,5,5,0.1592,1.59,https://www.lcsc.com/product-detail/C20610289.html
+16,C2988369,GT-USB-7010ASV,G-Switch,SMD,,"USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount, Right Angle",yes,10,5,5,0.0801,0.8,https://www.lcsc.com/product-detail/C2988369.html
+17,C82544,1N5819HW-7-F,DIODES,SOD-123,,1 Independent 40V 450mV@1A 1A SOD-123 Single Diodes RoHS,yes,10,10,10,0.0445,0.45,https://www.lcsc.com/product-detail/C82544.html
+18,C52923,CL05A105KA5NQNC,Samsung Electro-Mechanics,0402,,1uF ±10% 25V Ceramic Capacitor X5R 0402,yes,100,100,100,0.004,0.4,https://www.lcsc.com/product-detail/C52923.html
+19,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,,100nF ±10% 16V Ceramic Capacitor X7R 0402,yes,100,100,100,0.0021,0.21,https://www.lcsc.com/product-detail/C1525.html
+,Shipping,,,,,,,,,,11.17,,
+,,,,,,,,,,,,,
+,PCB,,,,,,,,,,4.1,,
+,Stencil,,,,,,,,,,7.22,,
+,Shipping,,,,,,,,,,22.62,,
