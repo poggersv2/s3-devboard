@@ -19,6 +19,14 @@
 # TODO new rule: non-plated slots: min diameter/width 1.0mm
 # JLCPCB: "The minimum Non-Plated Slot Width is 1.0mm, please draw the slot outline in the mechanical layer(GML or GKO)""
 
+(rule "USB-C J1 J2 pad to NPTH"
+  (constraint hole_clearance (min 0.19mm))
+  (condition "(A.memberOfFootprint('J1') && B.memberOfFootprint('J1')) || (A.memberOfFootprint('J2') && B.memberOfFootprint('J2'))"))
+
+(rule "USB-C J1 J2 pad to board edge"
+  (constraint edge_clearance (min 0.2mm))
+  (condition "A.memberOfFootprint('J1') || A.memberOfFootprint('J2')"))
+
 (rule "Track width, outer layer (1oz copper)"
 	(layer outer)
 	(condition "A.Type == 'track'")
